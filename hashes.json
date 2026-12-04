@@ -3,28 +3,28 @@
     "Loyalsoldier/v2ray-rules-dat": {
       "assets": {
         "geoip.dat": {
-          "sha256_hex": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
-          "sha256_sri": "sha256-ncjn3o24MAzie2BvSjBjImVxPS8zvMVowNLETIJchoc="
+          "sha256_hex": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
+          "sha256_sri": "sha256-AOMAPXkMjijMWhd9KWIm3A9jDCljgqvQDmIiBk7NxaA="
         },
         "geosite.dat": {
-          "sha256_hex": "5f7d7a179ada8f17ffb77f9189665a8a54aad39d46ec5e9fafd75b62a3e0c680",
-          "sha256_sri": "sha256-X316F5rajxf/t3+RiWZailSq051G7F6fr9dbYqPgxoA="
+          "sha256_hex": "588e797a3ea26dabfe6f3795a06c53568746297a89528534b53214f7b89bfece",
+          "sha256_sri": "sha256-WI55ej6ibav+bzeVoGxTVodGKXqJUoU0tTIU97ib/s4="
         }
       },
-      "release": "202612022205"
+      "release": "202612032204"
     },
     "elysias123/geosite": {
       "assets": {
         "geoip.dat": {
-          "sha256_hex": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687",
-          "sha256_sri": "sha256-ncjn3o24MAzie2BvSjBjImVxPS8zvMVowNLETIJchoc="
+          "sha256_hex": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
+          "sha256_sri": "sha256-AOMAPXkMjijMWhd9KWIm3A9jDCljgqvQDmIiBk7NxaA="
         },
         "geosite.dat": {
-          "sha256_hex": "669a0e2acfbe60cdb1f6b319c953eb566310ef1caee21f5fa3001d7fea7b6eca",
-          "sha256_sri": "sha256-ZpoOKs++YM2x9rMZyVPrVmMQ7xyu4h9fowAdf+p7bso="
+          "sha256_hex": "82992279223e11dc907c6df2af70896b36c1e97d0be499989d5ea69116e5107d",
+          "sha256_sri": "sha256-gpkieSI+EdyQfG3yr3CJazbB6X0L5JmYnV6mkRblEH0="
         }
       },
-      "release": "202612021719"
+      "release": "202612032124"
     }
   }
 }
