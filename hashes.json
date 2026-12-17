@@ -7,24 +7,24 @@
           "sha256_sri": "sha256-UfLWXcZCczQjWwnhR3ljwIckHSXwwWu/nadE0fS1EBM="
         },
         "geosite.dat": {
-          "sha256_hex": "667ed5a15a2697a0202cd929505998cd735953a5e6d00cabce1fe687e5ea77c1",
-          "sha256_sri": "sha256-Zn7VoVoml6AgLNkpUFmYzXNZU6Xm0Ayrzh/mh+Xqd8E="
+          "sha256_hex": "af10196111a0de56d070f39cc5eab6f8ae724f827ef4da226d74d4115cb930cc",
+          "sha256_sri": "sha256-rxAZYRGg3lbQcPOcxeq2+K5yT4J+9NoibXTUEVy5MMw="
         }
       },
-      "release": "202612152204"
+      "release": "202612162203"
     },
     "elysias123/geosite": {
       "assets": {
         "geoip.dat": {
-          "sha256_hex": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
-          "sha256_sri": "sha256-UfLWXcZCczQjWwnhR3ljwIckHSXwwWu/nadE0fS1EBM="
+          "sha256_hex": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef",
+          "sha256_sri": "sha256-zP+vedPXbgR0699cmrwzzWkS9ooiiYq93zLIwGPw7u8="
         },
         "geosite.dat": {
-          "sha256_hex": "ff0a329467f7b38c4a5e0f117568bc3b8c9c42ce2b2e5857d254a3edda062acb",
-          "sha256_sri": "sha256-/woylGf3s4xKXg8RdWi8O4ycQs4rLlhX0lSj7doGKss="
+          "sha256_hex": "d4a66443995852b45cc06ae55283a14785012b6b4d84f7d17a55b9938c250250",
+          "sha256_sri": "sha256-1KZkQ5lYUrRcwGrlUoOhR4UBK2tNhPfRelW5k4wlAlA="
         }
       },
-      "release": "202612160943"
+      "release": "202612170206"
     }
   }
 }
